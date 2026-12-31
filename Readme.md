@@ -312,7 +312,7 @@ Storing the exchange rate at trip creation time rather than fetching it live on 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/virendrasahu/AI-Travel-Planner.git
+git clone https://github.com/vipulyadav/AI-Travel-Planner.git
 cd AI-Travel-Planner
 ```
 
@@ -519,4 +519,4 @@ This project is for educational and personal use.
 
 ---
 
-**Built with ❤️ using React, Node.js, and Google Gemini AI**
+**Built with ❤️ using React, Node.js, and Google Gemini AI**.........wherever virendersahu is written 
